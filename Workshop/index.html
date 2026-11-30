@@ -10,14 +10,19 @@
 </head>
 
 <body>
+
+
+
 	<header class="site-header">
 		<nav class="navigation">
 			<a href="#" class="logo"><b>Lumen Learn</b></a>
 
-			<div class="search">
+			<form class="search">
+
 				<input type="search" placeholder="Search courses, tutorials and topics" class="search-input">
 				<button type="submit" class="search-btn">Search</button>
-			</div>
+				
+			</form>
 
 			<span class="register">
 				<b class="login">Login</b>
@@ -71,7 +76,7 @@
 	    </div>
 
 	    <figure class="hero-figure">
-	    	<img src="images/learn.png"
+	    	<img src="Images/learn.png"
 	    		alt="code_image">
 	    </figure>
 
@@ -79,192 +84,118 @@
 
 
 				<!-- Courses -->
-	    <section class="courses-container" id="courses">
-	    	<h5 class="featured">Featured courses</h5>
-	    	<p class="des">Explore our range of courses, designed to help you develop new skills, gain practical knowledge, and enhance your learning experience..</p>
-
-	    	<div class="courses-grid">
-		    		<article class="html-card">
-			    		<img src="Images/html.jpeg" alt= html_image class="html-img">
-			    		<div class="card-body">
-				    		<h1>HTML Foundations</h1>
-				    		<p>Learn how web pages are structured: headings, lists, links, images, forms and <br>semantic elements. No experience needed.</p>
-
-				    		<span class="html-about">
-				    			<p>Begineer</p>
-				    			<p>6 weeks</p>
-				    			<p>4.8 rating</p>
-
-				    		</span>
-
-			    			<button class="start-course-btn">Start course</button>
-			    		</div>
-
-
-		    		</article>
-
-
-		    		<div class="other-card-container"> 
-						<article class="other-card">
-				    		<img src="Images/css.jpeg" alt= css_image>
-				    		<div class="card-body">
-					    		<h2>CSS Fundamentals</h2>
-					    		<p class="text">Discover how to style websites using CSS. Learn selectors, colors, typography, box model, Flexbox, CSS Grid and responsive web design.</p>
-
-					    		<span class="about">
-					    			<p>Begineer</p>
-					    			<p>6 weeks</p>
-					    			<p>4.8 rating</p>
-
-					    		</span>
-
-					    		<button>View course</button>
-				    		</div>
-
-
-
-				    	</article>
-
-
-
-				    	<article class="other-card">
-				    		<img src="Images/js.jpeg" alt= js_image>
-
-				    		<div class="card-body">
-					    		<h2>JavaScript Programming</h2>
-					    		<p class="text">Learn how to make websites interactive using JavaScript. Explore variables, functions, conditions, loops, arrays, objects and DOM manipulation.</p>
-
-					    		<span class="about">
-					    			<p>Begineer</p>
-					    			<p>6 weeks</p>
-					    			<p>4.8 rating</p>
-
-					    		</span>
-
-					    		<button>View course</button>		    			
-				    		</div>
-
-
-				    	</article>
-
-
-
-				    	<article class="other-card">
-				    		<img src="Images/php.jpeg" alt= php_image>
-
-				    		<div class="card-body">
-					    		<h2>PHP Development</h2>
-					    		<p class="text">Learn server-side programming using PHP. Explore variables, arrays, functions, forms, validation, sessions, database connectivity and dynamic web development.</p>
-
-					    		<span class="about">
-					    			<p>Begineer</p>
-					    			<p>6 weeks</p>
-					    			<p>4.8 rating</p>
-
-					    		</span>
-
-					    		<button>View course</button>		    			
-				    		</div>
-
-
-				    	</article>
-
-
-				    	<article class="other-card">
-				    		<img src="Images/react.jpeg" alt= react_image>
-
-				    		<div class="card-body">
-					    		<h2>React Development</h2>
-					    		<p class="text">Learn frontend development using React. Explore components, props, state, hooks, events, conditional rendering and reusable user interfaces.</p>
-
-					    		<span class="about">
-					    			<p>Begineer</p>
-					    			<p>6 weeks</p>
-					    			<p>4.8 rating</p>
-
-					    		</span>
-
-				    		<button>View course</button>		    			
-
-				    		</div>
-
-
-				    	</article>
-
-
-				    	<article class="other-card">
-				    			<img src="Images/node.jpeg" alt= node_image>
-					    		<div class="card-body">
-			
-						    		<h2>Node.js and Express</h2>
-						    		<p class="text">Learn backend development using Node.js and Express. Explore servers, routing, middleware, APIs, requests, responses and application development.</p>
-
-						    		<span class="about">
-						    			<p>Begineer</p>
-						    			<p>6 weeks</p>
-						    			<p>4.8 rating</p>
-
-						    		</span>
-
-						    		<button>View course</button>		    			
-				    		</div>
-
-
-				    	</article>
-
-
-				    	<article class="other-card">
-				    		<img src="Images/database.jpeg" alt= sql_image>
-
-				    		<div class="card-body">
-					    		<h2>Database and SQL</h2>
-					    		<p class="text">Learn database management using SQL. Explore tables, queries, relationships, joins, filtering, sorting, data manipulation and database design.</p>
-
-					    		<span class="about">
-					    			<p>Begineer</p>
-					    			<p>6 weeks</p>
-					    			<p>4.8 rating</p>
-
-					    		</span>
-
-					    		<button>View course</button>
-
-				    		</div>
-
-
-				    	</article>
-
-
-
-
-
-<!-- 				    	<article class="extra-card">
-				    		<img src="" alt= >
-				    		<div class="card-body">
-					    		<h2>Looking for something else?</h2>
-					    		<p class="text">Explore every course, workshop guide and study sheet in the resource library</p>
-
-					    		<button>Browse all resource</button>
-				    		</div>
-
-
-				    	</article>
- -->				    	
-		    		</div>
-
-
-
-
-
-
-
-		    	
-	    	</div>
-
-
-	    </section>
-
-	    <!-- AI resources -->
+	   	<!-- Courses -->
+	<section class="courses-container" id="courses">
+		<div class="courses-head">
+			<h5 class="featured">Featured courses</h5>
+			<p class="des">Explore our range of courses, designed to help you develop new skills, gain practical knowledge, and enhance your learning experience.</p>
+		</div>
+
+		<div class="courses-grid">
+			<article class="html-card">
+				<img src="Images/html.jpeg" alt="html_image" class="html-img">
+				<div class="card-body">
+					<h1>HTML Foundations</h1>
+					<p>Learn how web pages are structured: headings, lists, links, images, forms and semantic elements. No experience needed.</p>
+					<ul class="course-meta">
+						<li><i class="fa-solid fa-signal"></i> Beginner</li>
+						<li><i class="fa-regular fa-clock"></i> 6 weeks</li>
+						<li><i class="fa-solid fa-star"></i> 4.8 rating</li>
+					</ul>
+					<button class="start-course-btn">Start course</button>
+				</div>
+			</article>
+
+			<div class="other-card-container">
+				<article class="other-card">
+					<img src="Images/css.jpeg" alt="css_image">
+					<div class="card-body">
+						<h2>CSS Fundamentals</h2>
+						<p class="text">Discover how to style websites using CSS. Learn selectors, colors, typography, box model, Flexbox, CSS Grid and responsive web design.</p>
+						<ul class="course-meta">
+								<li><i class="fa-solid fa-signal"></i> Beginner</li>
+								<li><i class="fa-regular fa-clock"></i> 6 weeks</li>
+								<li><i class="fa-solid fa-star"></i> 4.8 rating</li>
+							</ul>
+						<button>View course</button>
+					</div>
+				</article>
+
+				<article class="other-card">
+					<img src="Images/js.jpeg" alt="js_image">
+					<div class="card-body">
+						<h2>JavaScript Programming</h2>
+						<p class="text">Learn how to make websites interactive using JavaScript. Explore variables, functions, conditions, loops, arrays, objects and DOM manipulation.</p>
+						<ul class="course-meta">
+								<li><i class="fa-solid fa-signal"></i> Beginner</li>
+								<li><i class="fa-regular fa-clock"></i> 6 weeks</li>
+								<li><i class="fa-solid fa-star"></i> 4.8 rating</li>
+							</ul>
+						<button>View course</button>
+					</div>
+				</article>
+
+				<article class="other-card">
+					<img src="Images/php.jpeg" alt="php_image">
+					<div class="card-body">
+						<h2>PHP Development</h2>
+						<p class="text">Learn server-side programming using PHP. Explore variables, arrays, functions, forms, validation, sessions, database connectivity and dynamic web development.</p>
+						<ul class="course-meta">
+								<li><i class="fa-solid fa-signal"></i> Beginner</li>
+								<li><i class="fa-regular fa-clock"></i> 6 weeks</li>
+								<li><i class="fa-solid fa-star"></i> 4.8 rating</li>
+							</ul>
+						<button>View course</button>
+					</div>
+				</article>
+
+				<article class="other-card">
+					<img src="Images/react.jpeg" alt="react_image">
+					<div class="card-body">
+						<h2>React Development</h2>
+						<p class="text">Learn frontend development using React. Explore components, props, state, hooks, events, conditional rendering and reusable user interfaces.</p>
+						<ul class="course-meta">
+								<li><i class="fa-solid fa-signal"></i> Beginner</li>
+								<li><i class="fa-regular fa-clock"></i> 6 weeks</li>
+								<li><i class="fa-solid fa-star"></i> 4.8 rating</li>
+							</ul>
+						<button>View course</button>
+					</div>
+				</article>
+
+				<article class="other-card">
+					<img src="Images/node.jpeg" alt="node_image">
+					<div class="card-body">
+						<h2>Node.js and Express</h2>
+						<p class="text">Learn backend development using Node.js and Express. Explore servers, routing, middleware, APIs, requests, responses and application development.</p>
+						<ul class="course-meta">
+								<li><i class="fa-solid fa-signal"></i> Beginner</li>
+								<li><i class="fa-regular fa-clock"></i> 6 weeks</li>
+								<li><i class="fa-solid fa-star"></i> 4.8 rating</li>
+							</ul>
+						<button>View course</button>
+					</div>
+				</article>
+
+				<article class="other-card">
+					<img src="Images/database.jpeg" alt="sql_image">
+					<div class="card-body">
+						<h2>Database and SQL</h2>
+						<p class="text">Learn database management using SQL. Explore tables, queries, relationships, joins, filtering, sorting, data manipulation and database design.</p>
+						<ul class="course-meta">
+								<li><i class="fa-solid fa-signal"></i> Beginner</li>
+								<li><i class="fa-regular fa-clock"></i> 6 weeks</li>
+								<li><i class="fa-solid fa-star"></i> 4.8 rating</li>
+							</ul>
+						<button>View course</button>
+					</div>
+				</article>
+
+			</div>
+		</div>
+	</section>
+
+	<!-- AI resources -->
 
 	    <section class="AI-container" id="resources">
 
@@ -282,7 +213,7 @@
 	    		
 	    		<figure class="card-AI">
 	    			<img src="Images/AI.png" alt="AI-cards" class=AI_img>
-	    			<h3>AI Engineering: Using Coding Agents</h3>
+	    			<h4>AI Engineering: Using Coding Agents</h4>
 	    			<span>
 	    				<i class="fa-solid fa-star" ></i>
 	    				<p>4.6 (1K) . Learning Plan</p>
@@ -292,7 +223,7 @@
 
 	    		<figure class="card-AI">
 	    			<img src="Images/AI_2.png" alt="AI-cards" class="AI_img">
-	    			<h3>AI for Data Analytics</h3>
+	    			<h4>AI for Data Analytics</h4>
 	    			<span>
 	    				<i class="fa-solid fa-star"></i>
 	    				<p>4.6 (1K) . Learning Plan</p>
@@ -302,7 +233,7 @@
 
 	    		<figure class="card-AI">
 	    			<img src="Images/AI.png" alt="AI-cards" class="AI_img">
-	    			<h3>AI for Project Management</h3>
+	    			<h4>AI for Project Management</h4>
 	    			<span>
 	    				<i class="fa-solid fa-star"></i>
 	    				<p>4.6 (1K) . Learning Plan</p>
@@ -312,7 +243,7 @@
 
 	    		<figure class="card-AI">
 	    			<img src="Images/AI.png" alt="AI-cards" class="AI_img">
-	    			<h3>AI for Digital Marketing</h3>
+	    			<h4>AI for Digital Marketing</h4>
 	    			<span>
 	    				<i class="fa-solid fa-star"></i>
 	    				<p>4.6 (1K) . Learning Plan</p>
@@ -327,31 +258,43 @@
 	    </section>  
 
 
-	    <!-- Tutorial video -->
-
-	    <section>
-	    	
-	    	<div class="vd" id="tutorials">
-	    		<h1>Tutorial</h1>
-	    		<p>"Watch this HTML tutorial to learn the basics of HTML, including how to structure web pages using elements and tags."</p>
-
-				<video controls>
-				    <source src="Images/vd.mp4" type="video/mp4">
-				   
-				</video>
-
-	    	<p>A short animation showing how code on the left becomes a page on the right.</p>
 
 
-	    	</div>
-	    	
-	    	
+<!-- Tutorial Video and Audio -->
 
+<section class="video-tutorial" id="tutorials">
 
+    <div class="video-content">
+        <h1>Tutorial</h1>
+        <p>
+            Watch this HTML tutorial to learn the basics of HTML,
+            including how to structure web pages using elements and tags.
+        </p>
+    </div>
 
+    <!-- Video Player -->
+    <video controls>
+        <source src="Images/vd.mp4" type="video/mp4">
+        	Your browser does not support video tag.
+    </video>
 
+    <p class="caption">
+        A short animation showing how code on the left becomes a page on the right.
+    </p>
 
-	    </section>
+    <!-- Audio Player -->
+    <div class="audio-content">
+        <h3>Listen to the Audio Tutorial</h3>
+
+        <audio controls>
+            <source src="Images/sound.mp3" type="audio/mpeg">
+            	Your browser does not support audio tag.
+        </audio>
+    </div>
+
+</section>
+
+ 
 
 
 	</main>
@@ -363,8 +306,9 @@
 
 	<p class="f_logo">Lumen Learn</p>
 
-	<p>Lumen Learn is a student learning resource platform that provides accessible learning materials, courses, and resources to help students gain knowledge, develop skills, and grow academically.</p>
-	<p>&copy; 2026 	Lumen Learn. All right reserved.</p>
+	<p class="f-text">Lumen Learn is a student learning resource platform that provides accessible learning materials, courses, and resources to help students gain knowledge, develop skills, and grow academically.</p>
+
+	<p class="copy">&copy; 2026 	Lumen Learn. All right reserved.</p>
 
 </footer>
 
