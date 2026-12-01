@@ -16,6 +16,9 @@
 	
 <?php
 
+require_once 'functions.php';
+require_once 'functions.php';
+
 		$courses = [
 
 
@@ -26,8 +29,8 @@
 		        "image" => "Images/css.jpeg",
 		        "alt" => "css_image",
 		        "level" => "Beginner",
-		        "duration" => "6 weeks",
-		        "rating" => "4.8",
+		        "duration" => "4 weeks",
+		        "rating" => "4.9",
 		        "button" => "View course"
 
 			],
@@ -38,9 +41,9 @@
 		        "description" => "Learn how to make websites interactive using JavaScript. Explore variables, functions, conditions, loops, arrays, objects and DOM manipulation.",
 		        "image" => "Images/js.jpeg",
 		        "alt" => "js_image",
-		        "level" => "Beginner",
+		        "level" => "Intermediate",
 		        "duration" => "6 weeks",
-		        "rating" => "4.8",
+		        "rating" => "4.2",
 		        "button" => "View course"
 
 			],
@@ -53,9 +56,9 @@
 		        "description" => "Learn server-side programming using PHP. Explore variables, arrays, functions, forms, validation, sessions, database connectivity and dynamic web development.",
 		        "image" => "Images/php.jpeg",
 		        "alt" => "php_image",
-		        "level" => "Beginner",
+		        "level" => "Intermediate",
 		        "duration" => "6 weeks",
-		        "rating" => "4.8",
+		        "rating" => "4.4",
 		        "button" => "View course"
 
 			],
@@ -67,9 +70,9 @@
 		        "description" => "Learn frontend development using React. Explore components, props, state, hooks, events, conditional rendering and reusable user interfaces.",
 		        "image" => "Images/react.jpeg",
 		        "alt" => "react_image",
-		        "level" => "Beginner",
-		        "duration" => "6 weeks",
-		        "rating" => "4.8",
+		        "level" => "Advanced",
+		        "duration" => "8 weeks",
+		        "rating" => "4.6",
 		        "button" => "View course"
 
 			],
@@ -81,9 +84,9 @@
 		        "description" => "Learn backend development using Node.js and Express. Explore servers, routing, middleware, APIs, requests, responses and application development.",
 		        "image" => "Images/node.jpeg",
 		        "alt" => "node_image",
-		        "level" => "Beginner",
-		        "duration" => "6 weeks",
-		        "rating" => "4.8",
+		        "level" => "Advanced",
+		        "duration" => "7 weeks",
+		        "rating" => "4.2",
 		        "button" => "View course"
 
 			],
@@ -97,7 +100,7 @@
 		        "image" => "Images/database.jpeg",
 		        "alt" => "sql_image",
 		        "level" => "Beginner",
-		        "duration" => "6 weeks",
+		        "duration" => "4 weeks",
 		        "rating" => "4.8",
 		        "button" => "View course"
 
@@ -147,7 +150,13 @@
 
 		];
 
+	
 
+		$beginnerCourses = getCourseByLevel($courses, "Beginner");
+		$coursesSummaries = getCourseSummaries($courses);
+		$totalWeeks = getTotalWeeks($courses);
+
+	
 
 	?>
 
@@ -242,7 +251,7 @@
 					<p>Learn how web pages are structured: headings, lists, links, images, forms and semantic elements. No experience needed.</p>
 					<ul class="course-meta">
 						<li><i class="fa-solid fa-signal"></i> Beginner</li>
-						<li><i class="fa-regular fa-clock"></i> 6 weeks</li>
+						<li><i class="fa-regular fa-clock"></i> 3 weeks</li>
 						<li><i class="fa-solid fa-star"></i> 4.8 rating</li>
 					</ul>
 					<button class="start-course-btn">Start course</button>
@@ -291,11 +300,49 @@
 
 				</article>
 
-
 			<?php endforeach; ?>
 
 
-		</div>
+			<section class="course-summary">
+
+				<h2>Beginner Courses</h2>
+
+				<ul>
+						<?php foreach ($beginnerCourses as $course): ?>
+							<li><?= $course["title"]?></li>
+					<?php endforeach; ?>
+
+				</ul>
+
+			</section>
+
+
+			<section class="course-summary">
+				
+				<h2>Course Summaries</h2>
+
+				<ul>
+					<?php  foreach ($coursesSummaries as $summary): ?>
+						<li> <?= $summary; ?> </li>
+
+					<?php endforeach; ?>
+				</ul>
+
+			</section>
+
+
+			<section class="course-summary">
+				
+				<h2>Total Course Duration</h2>
+				<p><?= $totalWeeks; ?></p>
+
+			</section>
+
+
+
+
+
+		
 	</section>
 
 	<!-- AI resources -->
@@ -386,6 +433,10 @@
 
 
 
+
+
+
+
 <footer id="about" >
 	
 
@@ -398,6 +449,8 @@
 </footer>
 
 
+	
+	
 </body>
 
 </html>
