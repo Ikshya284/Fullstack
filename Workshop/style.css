@@ -640,6 +640,111 @@ a:hover{
     overflow: hidden;
 }
 
+	/*courses summaries*/
+
+	.course-overview{
+		grid-column: 1/-1;
+		display: grid;
+		grid-template-columns: 1fr 1fr 1fr;
+		background: #000;
+		color: var(--white);
+		border-radius: 18px;
+		border-bottom: 4px solid var(--green);
+		overflow: hidden;
+		padding: 34px 40px 38px;
+	}
+
+	.hd{
+		display: flex;
+		align-items: center;
+		gap: 12px;
+		font-size: 21px;
+		font-weight: 700;
+		margin: 0 0 24px;
+	}
+
+	.hd i{
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		width: 36px;
+		height: 36px;
+		border-radius: 8px;
+		background: var(--green);
+		color: var(--ink);
+		font-size: 15px;
+	}
+
+	.course-overview ul{
+		list-style: none;
+
+	}
+
+.beginner ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: flex-start;
+    padding: 0;
+    margin: 0;
+}
+
+
+	.beginner li{
+	padding: 6px 10px;
+	border: 1px solid var(--green);
+	border-radius: 888px;
+	font-size: 14px;
+	font-weight: 500;
+	transition: background .2s ease, color .2s ease;
+	}
+
+	.beginner li:hover{
+	background: var(--green);
+	color: var(--ink);
+	}
+
+	.summaries {
+    padding-left: 10px;
+	}
+
+
+	.summaries ul{
+	padding-left: 22px;
+	border-left: 2px solid #26343f;
+	}
+
+
+	.summaries li{
+	
+	padding: 5px 0;
+	font-size: 15px;
+	color: #cfdbe5;
+	}
+
+
+	.total p{
+		margin: 0;
+		font-size: 72px;
+		font-weight: 800;
+		
+		color: var(--green);
+	}
+
+	.weeks{
+		font-size: 18px;
+		color: var(--green);
+		padding-top: 60px;
+		padding-left:10px;
+		color: ;
+
+	}
+
+	.total span{
+		display: flex;
+	}
+
+
 
 
 /*card AI*/
@@ -704,6 +809,7 @@ a:hover{
     padding: 40px 20px 80px;
     text-align: center;
 }
+
 
 
 

@@ -207,23 +207,7 @@ require_once 'functions.php';
 	    	<button class="video-btn">Watch a 10-second intro</button>
       	</div>
 
-<!-- 
-	    <div class="hero-stats">
-	        <span>
-	            <b>8</b>
-	            <p>Courses</p>
-	        </span>
 
-	        <span>
-	            <b>40+</b>
-	            <p>Tutorials</p>
-	        </span>
-
-	        <span>
-	            <b>Free</b>
-	            <p>For enrolled students</p>
-	        </span> -->
-	    <!-- </div> -->
 
 	    <figure class="hero-figure">
 	    	<img src="Images/learn.png"
@@ -303,40 +287,40 @@ require_once 'functions.php';
 			<?php endforeach; ?>
 
 
-			<section class="course-summary">
+			<!-- course sumamries -->
+			<div class="course-overview">
 
-				<h2>Beginner Courses</h2>
-
-				<ul>
+				<section class="beginner">
+					<h2 class="hd"><i class="fa-solid fa-signal"></i> Beginner Courses</h2>
+					<ul>
 						<?php foreach ($beginnerCourses as $course): ?>
-							<li><?= $course["title"]?></li>
-					<?php endforeach; ?>
+							<li><?= $course["title"] ?></li>
+						<?php endforeach; ?>
+					</ul>
+				</section>
 
-				</ul>
+				<section class="summaries">
+					<h2 class="hd"><i class="fa-solid fa-list"></i> Course Summaries</h2>
+					<ul>
+						<?php foreach ($coursesSummaries as $summary): ?>
+							<li><?= $summary; ?></li>
+						<?php endforeach; ?>
+					</ul>
+				</section>
 
-			</section>
-
-
-			<section class="course-summary">
-				
-				<h2>Course Summaries</h2>
-
-				<ul>
-					<?php  foreach ($coursesSummaries as $summary): ?>
-						<li> <?= $summary; ?> </li>
-
-					<?php endforeach; ?>
-				</ul>
-
-			</section>
+				<section class="total">
+					<h2 class="hd"><i class="fa-regular fa-clock"></i> Total Course Duration</h2>
+					<span>
+						<p><?= $totalWeeks; ?></p>
+						<small class="weeks">weeks</small>
+					</span>
 
 
-			<section class="course-summary">
-				
-				<h2>Total Course Duration</h2>
-				<p><?= $totalWeeks; ?></p>
+				</section>
 
-			</section>
+			</div>
+
+	
 
 
 
@@ -392,47 +376,46 @@ require_once 'functions.php';
 
 
 
-<!-- Tutorial Video and Audio -->
+	<!-- Tutorial Video and Audio -->
 
-<section class="video-tutorial" id="tutorials">
+	<section class="video-tutorial" id="tutorials">
 
-    <div class="video-content">
-        <h1>Tutorial</h1>
-        <p>
-            Watch this HTML tutorial to learn the basics of HTML,
-            including how to structure web pages using elements and tags.
-        </p>
-    </div>
+	    <div class="video-content">
+	        <h1>Tutorial</h1>
+	        <p>
+	            Watch this HTML tutorial to learn the basics of HTML,
+	            including how to structure web pages using elements and tags.
+	        </p>
+	    </div>
 
-    <!-- Video Player -->
-    <video controls>
-        <source src="Images/vd.mp4" type="video/mp4">
-        	Your browser does not support video tag.
-    </video>
+	    <!-- Video Player -->
+	    <video controls>
+	        <source src="Images/vd.mp4" type="video/mp4">
+	        	Your browser does not support video tag.
+	    </video>
 
-    <p class="caption">
-        A short animation showing how code on the left becomes a page on the right.
-    </p>
+	    <p class="caption">
+	        A short animation showing how code on the left becomes a page on the right.
+	    </p>
 
-    <!-- Audio Player -->
-    <div class="audio-content">
-        <h3>Listen to the Audio Tutorial</h3>
+	    <!-- Audio Player -->
+	    <div class="audio-content">
+	        <h3>Listen to the Audio Tutorial</h3>
 
-        <audio controls>
-            <source src="Images/sound.mp3" type="audio/mpeg">
-            	Your browser does not support audio tag.
-        </audio>
-    </div>
+	        <audio controls>
+	            <source src="Images/sound.mp3" type="audio/mpeg">
+	            	Your browser does not support audio tag.
+	        </audio>
+	    </div>
 
-</section>
+	</section>
+
+
 
  
 
 
 	</main>
-
-
-
 
 
 
