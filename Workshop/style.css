@@ -562,7 +562,7 @@ a:hover{
     align-items: center;
     gap: 30px;
 
-    width: 1200px;
+    width: 1150px;
 
 
     margin: 40px auto;
@@ -904,7 +904,407 @@ footer{
  }
 
 
+ /*Tablet responsive*/
+/* Tablet: up to 1024px */
+@media (max-width: 1024px){
 
+	/*header*/
+	.site-header nav{
+		padding: 14px 24px;
+		gap: 20px;
+	}
+
+	.logo{
+		font-size: 1.3rem;
+		padding: .5rem 0;
+		white-space: nowrap;
+	}
+
+	.search{
+		flex: 1;
+		width: auto;
+		max-width: 440px;
+		height: 44px;
+	}
+
+	.search input{
+		min-width: 0;
+		font-size: 16px;
+	}
+
+	.search-btn{
+		height: 44px;
+	}
+
+	.login{
+		font-size: 16px;
+	}
+
+	.signup-btn{
+		padding: 9px 18px;
+	}
+
+	.nav-links{
+		flex-wrap: wrap;
+		justify-content: center;
+		gap: 8px 28px;
+		margin: 0;
+		padding: 12px 24px;
+	}
+
+	.nav-links li a{
+		margin-left: 0;
+		font-size: 17px;
+	}
+
+	/*hero*/
+	.hero-content{
+		padding: 36px 24px;
+		gap: 28px;
+	}
+
+	.hero-figure{
+		flex: 1 1 0;
+		min-width: 0;
+		margin: 0;
+		padding: 0;
+	}
+
+	.hero-figure h1{
+		font-size: 34px;
+	}
+
+	.hero-figure p{
+		font-size: 18px;
+	}
+
+	.hero-figure img{
+		width: 100%;
+		height: 320px;
+		padding-top: 0;
+		object-fit: cover;
+	}
+
+	/*courses*/
+	.courses-container{
+		padding: 56px 24px 32px;
+	}
+
+	.courses-grid{
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+		gap: 22px;
+	}
+
+	.html-card .card-body{
+		padding: 28px;
+	}
+
+	.other-card-container{
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+		gap: 22px;
+	}
+
+	.other-card img{
+		height: 210px;
+	}
+
+	/*overview band: beginner + summaries side by side, total underneath*/
+	.course-overview{
+		grid-template-columns: 1fr 1fr;
+		gap: 32px 36px;
+		padding: 30px;
+	}
+
+	.total{
+		grid-column: 1 / -1;
+		padding-top: 26px;
+		border-top: 1px solid #26343f;
+	}
+
+	.total p{
+		font-size: 60px;
+	}
+
+	.total span{
+		align-items: baseline;
+	}
+
+	.weeks{
+		padding-top: 0;
+	}
+
+	/*AI resources: intro on top, cards below*/
+	.AI-container{
+		grid-template-columns: 1fr;
+		width: auto;
+		min-height: 0;
+		margin: 32px 24px;
+		padding: 28px;
+		gap: 24px;
+	}
+
+	.AI-intro h2{
+		font-size: 24px;
+	}
+
+	/*video*/
+	.video-tutorial{
+		padding: 32px 24px 64px;
+	}
+
+	/*footer*/
+	footer{
+		height: auto;
+		padding: 44px 24px 28px;
+	}
+}
+
+/* Mobile: up to 767px */
+@media (max-width: 767px){
+
+	/*header: logo + login on the first row, search on its own row*/
+	.site-header nav{
+		flex-wrap: wrap;
+		padding: 12px 16px;
+		gap: 10px;
+	}
+
+	.logo{
+		order: 1;
+		font-size: 1.2rem;
+	}
+
+	.register{
+		order: 2;
+		margin-left: auto;
+		gap: 12px;
+	}
+
+	.login{
+		font-size: 15px;
+	}
+
+	.signup-btn{
+		padding: 7px 14px;
+		font-size: 15px;
+	}
+
+	.search{
+		order: 3;
+		flex: 1 1 100%;
+		max-width: none;
+		width: 100%;
+		height: 42px;
+	}
+
+	.search-btn{
+		height: 42px;
+		padding: 8px 14px;
+	}
+
+	.nav-links{
+		gap: 6px 20px;
+		padding: 10px 16px;
+	}
+
+	.nav-links li a{
+		font-size: 16px;
+	}
+
+	/*hero*/
+	.hero-content{
+		flex-direction: column;
+		align-items: stretch;
+		gap: 20px;
+		padding: 32px 16px 36px;
+	}
+
+	.hero-figure{
+		flex: none;
+		width: 100%;
+	}
+
+	.hero-figure h1{
+		font-size: 28px;
+	}
+
+	.hero-figure p{
+		font-size: 17px;
+		padding: .8em 0;
+	}
+
+	.hero-figure img{
+		height: 220px;
+	}
+
+	.browse-btn, .video-btn{
+		margin: 0 8px 10px 0;
+	}
+
+	/*courses*/
+	.courses-container{
+		padding: 44px 16px 24px;
+	}
+
+	.courses-head{
+		margin-bottom: 28px;
+	}
+
+	.featured{
+		font-size: 28px;
+	}
+
+	.des{
+		font-size: 15px;
+	}
+
+	.courses-grid{
+		grid-template-columns: minmax(0, 1fr);
+		gap: 18px;
+	}
+
+	.html-card{
+		grid-template-columns: minmax(0, 1fr);
+	}
+
+	.other-card-container{
+		grid-template-columns: minmax(0, 1fr);
+		gap: 18px;
+	}
+
+	.html-card img{
+		height: 210px;
+	}
+
+	.html-card .card-body{
+		padding: 24px 20px 26px;
+	}
+
+	.card-body h1{
+		font-size: 26px;
+	}
+
+	.other-card img{
+		height: 200px;
+	}
+
+	/*overview band: everything stacked*/
+	.course-overview{
+		grid-template-columns: minmax(0, 1fr);
+		gap: 26px;
+		padding: 26px 20px 30px;
+	}
+
+	.summaries,
+	.total{
+		padding: 26px 0 0;
+		border-top: 1px solid #26343f;
+	}
+
+	.hd{
+		font-size: 18px;
+		margin-bottom: 18px;
+	}
+
+	.hd i{
+		width: 32px;
+		height: 32px;
+		font-size: 14px;
+	}
+
+	.total span{
+		align-items: baseline;
+	}
+
+	.total p{
+		font-size: 56px;
+	}
+
+	.weeks{
+		padding-top: 0;
+		font-size: 16px;
+	}
+
+	/*AI resources: cards scroll sideways*/
+	.AI-container{
+		margin: 24px 16px;
+		padding: 24px 18px;
+		gap: 20px;
+		overflow: hidden;
+	}
+
+	.AI-intro h2{
+		font-size: 22px;
+		margin-bottom: 12px;
+	}
+
+	.AI-cards{
+		grid-template-columns: none;
+		grid-auto-flow: column;
+		grid-auto-columns: 210px;
+		overflow-x: auto;
+		overscroll-behavior-x: contain;
+		scroll-snap-type: x mandatory;
+		padding-bottom: 8px;
+	}
+
+	.card-AI{
+		scroll-snap-align: start;
+	}
+
+	/*video*/
+	.video-tutorial{
+		padding: 32px 16px 56px;
+	}
+
+	.video-content h1{
+		font-size: 28px;
+	}
+
+	/*footer*/
+	footer{
+		padding: 36px 20px 24px;
+	}
+
+	.f_logo{
+		font-size: 22px;
+	}
+
+	.f-text{
+		font-size: 14px;
+	}
+}
+
+/* Small phones: up to 480px */
+@media (max-width: 480px){
+
+	.browse-btn, .video-btn{
+		display: block;
+		width: 100%;
+		margin: 0 0 10px;
+	}
+
+	.start-course-btn{
+		width: 100%;
+	}
+
+	.hero-figure h1{
+		font-size: 26px;
+	}
+
+	.hero-figure img{
+		height: 190px;
+	}
+
+	.html-card img,
+	.other-card img{
+		height: 180px;
+	}
+
+	.total p{
+		font-size: 48px;
+	}
+}
 
 
 
