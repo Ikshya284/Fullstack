@@ -24,25 +24,26 @@ require_once 'functions.php';
 
 			[
 			
+		        "id" => 2,
 		        "title" => "CSS Fundamentals",
 		        "description" => "Discover how to style websites using CSS. Learn selectors, colors, typography, box model, Flexbox, CSS Grid and responsive web design.",
 		        "image" => "Images/css.jpeg",
 		        "alt" => "css_image",
 		        "level" => "Beginner",
-		        "duration" => "4 weeks",
+		        "duration" => "4",
 		        "rating" => "4.9",
 		        "button" => "View course"
 
 			],
 
 			[
-			
+			        "id" => 3,
 		        "title" => "JavaScript Programming",
 		        "description" => "Learn how to make websites interactive using JavaScript. Explore variables, functions, conditions, loops, arrays, objects and DOM manipulation.",
 		        "image" => "Images/js.jpeg",
 		        "alt" => "js_image",
 		        "level" => "Intermediate",
-		        "duration" => "6 weeks",
+		        "duration" => "6",
 		        "rating" => "4.2",
 		        "button" => "View course"
 
@@ -52,12 +53,13 @@ require_once 'functions.php';
 
 			[
 			
+		        "id" => 4,
 		        "title" => "PhP Development",
 		        "description" => "Learn server-side programming using PHP. Explore variables, arrays, functions, forms, validation, sessions, database connectivity and dynamic web development.",
 		        "image" => "Images/php.jpeg",
 		        "alt" => "php_image",
 		        "level" => "Intermediate",
-		        "duration" => "6 weeks",
+		        "duration" => "6",
 		        "rating" => "4.4",
 		        "button" => "View course"
 
@@ -66,12 +68,13 @@ require_once 'functions.php';
 
 			[
 			
+		        "id" => 5,
 		        "title" => "React Development",
 		        "description" => "Learn frontend development using React. Explore components, props, state, hooks, events, conditional rendering and reusable user interfaces.",
 		        "image" => "Images/react.jpeg",
 		        "alt" => "react_image",
 		        "level" => "Advanced",
-		        "duration" => "8 weeks",
+		        "duration" => "8",
 		        "rating" => "4.6",
 		        "button" => "View course"
 
@@ -80,12 +83,13 @@ require_once 'functions.php';
 
 				[
 			
+		        "id" => 6,
 		        "title" => "Node.js and Express",
 		        "description" => "Learn backend development using Node.js and Express. Explore servers, routing, middleware, APIs, requests, responses and application development.",
 		        "image" => "Images/node.jpeg",
 		        "alt" => "node_image",
 		        "level" => "Advanced",
-		        "duration" => "7 weeks",
+		        "duration" => "7",
 		        "rating" => "4.2",
 		        "button" => "View course"
 
@@ -95,12 +99,13 @@ require_once 'functions.php';
 
 			[
 			
+		        "id" => 7,
 		        "title" => "Database and SQL",
 		        "description" => "Learn database management using SQL. Explore tables, queries, relationships, joins, filtering, sorting, data manipulation and database design.",
 		        "image" => "Images/database.jpeg",
 		        "alt" => "sql_image",
 		        "level" => "Beginner",
-		        "duration" => "4 weeks",
+		        "duration" => "4",
 		        "rating" => "4.8",
 		        "button" => "View course"
 
@@ -112,9 +117,12 @@ require_once 'functions.php';
 
 
 
-		$resources = [
+		/* ---- AI series: each one can point to a course through course_id (NULL = general track) ---- */
+		$aiResources = [
 
 			[
+		        "id" => 1,
+		        "course_id" => 3,
 		        "title" => "AI Engineering: Using Coding Agents",
 		        "image" => "Images/AI.png",
 		        "alt" => "AI_image",
@@ -123,6 +131,8 @@ require_once 'functions.php';
 			],
 
 			[
+		        "id" => 2,
+		        "course_id" => 7,
 		        "title" => "AI for Data Analytics",
 		        "image" => "Images/AI_2.png",
 		        "alt" => "AI_image",
@@ -130,8 +140,9 @@ require_once 'functions.php';
 		        "type" => "Learning Plan"
 			],
 
-
 			[
+		        "id" => 3,
+		        "course_id" => null,
 		        "title" => "AI for Project Management",
 		        "image" => "Images/AI_2.png",
 		        "alt" => "AI_image",
@@ -139,8 +150,9 @@ require_once 'functions.php';
 		        "type" => "Learning Plan"
 			],
 
-
 			[
+		        "id" => 4,
+		        "course_id" => null,
 		        "title" => "AI for Digital Marketing",
 		        "image" => "Images/AI_2.png",
 		        "alt" => "AI_image",
@@ -150,7 +162,77 @@ require_once 'functions.php';
 
 		];
 
-	
+		$images = [
+			[
+			"id" => 1,
+			"image" => "Images/html_cheatsheet.png"
+			],
+
+			[
+			"id" => 2,
+			"image" => "Images/css_fundamentals.jpg"
+			],
+
+			[
+			"id" => 3,
+			"image" => "Images/js_programming.jpg"
+			],
+
+			[
+			"id" => 4,
+			"image" => "Images/js_dom.jpg"
+			],
+
+			[
+			"id" => 5,
+			"image" => "Images/php_form.jpg"
+			],
+
+			[
+			"id" => 6,
+			"image" => "Images/react_prop.jpg"
+			],
+
+			[
+			"id" => 7,
+			"image" => "Images/sql_joins.jpg"
+			],
+
+			[
+			"id" => 8,
+			"image" => "Images/sql_query.jpg"
+			]
+		];
+
+
+		/* Course lookup (id => title). HTML Foundations is the featured card above, id 1 */
+		$courseNames = array_column($courses, "title", "id") + [1 => "HTML Foundations"];
+		$courseLevels = array_column($courses, "level", "id") + [1 => "Beginner"];
+
+
+		/* Resource types (kept separate so the name/icon is not repeated on every resource)*/
+		$resourceTypes = [
+			1 => ["name" => "Video",        "icon" => "fa-circle-play"],
+			2 => ["name" => "Cheat sheet",  "icon" => "fa-file-lines"],
+			3 => ["name" => "Practice lab", "icon" => "fa-flask"],
+			4 => ["name" => "AI tutor",     "icon" => "fa-robot"]
+		];
+
+
+		/* Course resources: course_id links each resource to its course, type_id to its type */
+		$courseResources = [
+			["id" => 1, "course_id" => 1, "type_id" => 2, "title" => "HTML Tags Cheat Sheet",         "minutes" => 10],
+			["id" => 2, "course_id" => 2, "type_id" => 3, "title" => "Style a Landing Page",          "minutes" => 45],
+			["id" => 3, "course_id" => 3, "type_id" => 4, "title" => "AI Debugging Assistant",        "minutes" => 20],
+			["id" => 4, "course_id" => 3, "type_id" => 3, "title" => "DOM Manipulation Practice",     "minutes" => 30],
+			["id" => 5, "course_id" => 4, "type_id" => 3, "title" => "PHP Forms and Validation Lab",  "minutes" => 40],
+			["id" => 6, "course_id" => 5, "type_id" => 1, "title" => "Components and Props Walkthrough", "minutes" => 25],
+			["id" => 7, "course_id" => 7, "type_id" => 1, "title" => "SQL Joins Explained",           "minutes" => 15],
+			["id" => 8, "course_id" => 7, "type_id" => 4, "title" => "AI SQL Query Helper",           "minutes" => 20]
+		];
+
+		/* tabs only for courses that actually have resources */
+		$resourceCourseIds = array_values(array_unique(array_column($courseResources, "course_id")));
 
 		$beginnerCourses = getCourseByLevel($courses, "Beginner");
 		$coursesSummaries = getCourseSummaries($courses);
@@ -184,6 +266,7 @@ require_once 'functions.php';
 			<ul class="nav-links">
 				<li><a href="#home" class="home">Home</a></li>
 				<li><a href="#courses" class="course">Courses</a></li>
+				<li><a href="#course-resources" class="course">Resources</a></li>
 				<li><a href="#resources" class="ai">AI resources</a></li>
 				<li><a href="#tutorials" class="tutorials">Tutorials</a></li>
 				<li><a href="#about" class="about">About Us</a></li>
@@ -263,7 +346,7 @@ require_once 'functions.php';
 
 
 							<li><i class="fa-solid fa-clock"></i>
-								<?= $course["duration"]; ?>
+								 <?= formatDuration($course["duration"]); ?>
 							</li>
 
 
@@ -329,6 +412,56 @@ require_once 'functions.php';
 		
 	</section>
 
+	<!-- Course resources -->
+
+	<section class="cr-section" id="course-resources">
+
+		<?php
+			/* thumbnail + rating of each resource's course (same idea as $courseNames; HTML Foundations is the featured card, id 1) */
+			$crImages  = array_column($images, "image",  "id") + [1 => "Images/html_cheatsheet.png"];
+			$crRatings = array_column($courses, "rating", "id") + [1 => "4.8"];
+		?>
+
+		<div class="cr-head">
+			<p class="cr-eyebrow">Learn by doing</p>
+			<h2>Resources for every course</h2>
+			<p class="cr-sub">Cheat sheets, labs, videos and AI tutors linked to the course you are studying.</p>
+		</div>
+
+		<div class="cr-tabs" role="tablist">
+			<button class="cr-tab active" data-filter="all" role="tab">All</button>
+			<?php foreach ($resourceCourseIds as $cid): ?>
+				<button class="cr-tab" data-filter="<?= $cid ?>" role="tab"><?= $courseNames[$cid] ?></button>
+			<?php endforeach; ?>
+		</div>
+
+		<div class="cr-grid">
+			<?php foreach ($courseResources as $res): ?>
+				<?php $type = $resourceTypes[$res["type_id"]]; ?>
+				<a href="#" class="cr-card" data-course="<?= $res["course_id"] ?>">
+					<div class="cr-thumb">
+						<img src="<?= $crImages[$res["id"]] ?>" alt="">
+					</div>
+					<div class="cr-body">
+						<div class="cr-top">
+							<span class="cr-course"><i class="fa-solid fa-book-open" aria-hidden="true"></i> <?= $courseNames[$res["course_id"]] ?></span>
+							<span class="cr-rating"><i class="fa-solid fa-star" aria-hidden="true"></i> <span class="cr-sr">Course rating </span><?= $crRatings[$res["course_id"]] ?></span>
+						</div>
+						<h3><?= $res["title"] ?></h3>
+						<div class="cr-meta">
+							<span class="cr-chips">
+								<span><i class="fa-solid <?= $type["icon"] ?>" aria-hidden="true"></i> <?= $type["name"] ?></span>
+								<span><i class="fa-solid fa-signal" aria-hidden="true"></i> <?= $courseLevels[$res["course_id"]] ?></span>
+								<span><i class="fa-regular fa-clock" aria-hidden="true"></i> <?= $res["minutes"] ?> min</span>
+							</span>
+						</div>
+					</div>
+				</a>
+			<?php endforeach; ?>
+		</div>
+
+	</section>
+
 	<!-- AI resources -->
 
 	    <section class="AI-container" id="resources">
@@ -346,7 +479,7 @@ require_once 'functions.php';
 	    	<div class="AI-cards" >
 	    		
 
-		    	<?php foreach($resources as $resource): ?>
+		    	<?php foreach($aiResources as $resource): ?>
 		    		<figure class="card-AI">
 		    			
 		    			<img src="<?= $resource["image"]; ?>" 
@@ -434,6 +567,23 @@ require_once 'functions.php';
 
 	
 	
+	<script>
+		// Course resources: filter cards by course tab
+		const tabs = document.querySelectorAll(".cr-tab");
+		const cards = document.querySelectorAll(".cr-card");
+
+		tabs.forEach(tab => {
+			tab.addEventListener("click", () => {
+				tabs.forEach(t => t.classList.remove("active"));
+				tab.classList.add("active");
+				cards.forEach(card => {
+					const show = tab.dataset.filter === "all" || card.dataset.course === tab.dataset.filter;
+					card.hidden = !show;
+				});
+			});
+		});
+	</script>
+
 </body>
 
 </html>
