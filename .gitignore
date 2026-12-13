@@ -1,0 +1,3 @@
+Workshop/config.php
+Workshop/uploads/*
+!Workshop/uploads/.gitkeep
