@@ -310,6 +310,10 @@ if (empty($errors)) {
 
 		<button type="submit">Add Resource</button>
 
+		<p class="back-link">
+		    <a href="index.php">← Back to Home</a>
+		</p>
+
 	</form>
 
 </body>

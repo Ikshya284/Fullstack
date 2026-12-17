@@ -310,12 +310,12 @@ $resourceTypes = $stmt->fetchAll(PDO::FETCH_ASSOC);
         >
 
         <!-- Existing image -->
-        <?php if (!empty($resource['image_path'])): ?>
+         <?php if (!empty($resource['image_path'])): ?>
 
             <p>Current Image:</p>
 
             <img
-                src="uploads/<?= htmlspecialchars($resource['image_path']) ?>"
+                src="uploads/<?= htmlspecialchars(basename($resource['image_path'])) ?>"
                 alt="Current resource image"
                 width="150"
             >
@@ -345,6 +345,9 @@ $resourceTypes = $stmt->fetchAll(PDO::FETCH_ASSOC);
         <?php endif; ?>
 
         <button type="submit">Save Changes</button>
+        <p class="back-link">
+            <a href="index.php">← Back to Home</a>
+        </p>
 
     </form>
 
