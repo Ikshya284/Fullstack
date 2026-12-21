@@ -1,4 +1,4 @@
-<!DOCTYPE  html>
+<?php require __DIR__ . '/session_config.php'; ?><!DOCTYPE  html>
 <html>
 <head>
 	<meta charset="UTF-8">
@@ -117,10 +117,7 @@
 				
 			</form>
 
-			<span class="register">
-				<b class="login">Login</b>
-				<button  class="signup-btn"><b>Signup</b></button>
-			</span>
+			<?php require __DIR__ . '/nav_user.php'; ?>
 			
 		</nav>
 

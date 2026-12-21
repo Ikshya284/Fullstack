@@ -1,4 +1,4 @@
-<!DOCTYPE  html>
+
 <html>
 <head>
 	<meta charset="UTF-8">
@@ -13,6 +13,7 @@
 	
 <?php
 
+require __DIR__ . '/session_config.php';
 require_once __DIR__ . '/connect.php';
 require_once __DIR__ . '/functions.php';
 
@@ -222,10 +223,7 @@ require_once __DIR__ . '/functions.php';
 
 		</form>
 
-			<span class="register">
-				<b class="login">Login</b>
-				<button  class="signup-btn"><b>Signup</b></button>
-			</span>
+			<?php require __DIR__ . '/nav_user.php'; ?>
 			
 		</nav>
 

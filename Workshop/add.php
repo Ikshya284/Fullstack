@@ -2,6 +2,7 @@
 
 require __DIR__ . '/connect.php';
 require __DIR__ . '/functions.php';
+require 'auth_check.php';
 
 //Create variables for form values
 $course_id = "";
@@ -10,9 +11,6 @@ $type_id ="";
 $minutes = "";
 $image_path ="";
 $errors = [];
-
-
-
 
 
 //fetch courses
